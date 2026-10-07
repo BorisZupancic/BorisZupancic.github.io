@@ -163,7 +163,7 @@ forgejoDefaultServer = "https://v11.next.forgejo.org"
   # globalWidgetPosition = "Right"
 
 [verification]
-  # google = ""
+  google = "0AnY5fub8eMo52dDDFCpJrxN2VIda8Ib27Sn1N-5jL8"
   # bing = ""
   # pinterest = ""
   # yandex = ""
