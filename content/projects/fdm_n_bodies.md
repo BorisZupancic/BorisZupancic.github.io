@@ -1,6 +1,6 @@
 +++
 date = '2023-01-01'
-draft = true
+draft = false
 title = 'FDM_n_Bodies'
 showDate = false
 +++
@@ -9,8 +9,5 @@ During my B.Sc. thesis project, I created the software [FDM_n_Bodies](https://gi
 
 I used this tool to generate data both for my [B.Sc. thesis report](/docs/bz_undergraduate_thesis.pdf) and eventual paper, [*Fuzzy Dark Matter and the Quasi-Particle Hypothesis*](https://doi.org/10.1093/mnras/stad3620), published with my undergraduate advisor Larry Widrow.
 
-*To-Do*:
-1. *Insert a visual of the simulations*
-2. *Add description of how to run a simulation.*
 
 
